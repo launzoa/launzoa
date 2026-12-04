@@ -13,7 +13,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C361%20hrs%2032%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C364%20hrs%2022%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-126%20hrs%2023%20mins-blue?style=flat)
 
@@ -23,15 +23,16 @@ Here are some ideas to get you started:
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Markdown                 5 hrs 25 mins       ████████████████░░░░░░░░░   62.34 % 
-Python                   3 hrs 16 mins       █████████░░░░░░░░░░░░░░░░   37.66 % 
+Markdown                 5 hrs 25 mins       █████████████░░░░░░░░░░░░   52.69 % 
+Python                   4 hrs 52 mins       ████████████░░░░░░░░░░░░░   47.29 % 
+Java                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🔥 Editors: 
-Obsidian                 5 hrs 25 mins       ████████████████░░░░░░░░░   62.34 % 
-VS Code                  3 hrs 16 mins       █████████░░░░░░░░░░░░░░░░   37.66 % 
+Obsidian                 5 hrs 25 mins       █████████████░░░░░░░░░░░░   52.69 % 
+VS Code                  4 hrs 52 mins       ████████████░░░░░░░░░░░░░   47.31 % 
 
 💻 Operating System: 
-Linux                    8 hrs 41 mins       █████████████████████████   100.00 % 
+Linux                    10 hrs 17 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
