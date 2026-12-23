@@ -23,15 +23,15 @@ Here are some ideas to get you started:
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Python                   10 hrs 54 mins      ██████████████████░░░░░░░   72.49 % 
-Markdown                 4 hrs 8 mins        ███████░░░░░░░░░░░░░░░░░░   27.51 % 
+Python                   10 hrs 16 mins      ████████████████████████░   96.98 % 
+Markdown                 19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.02 % 
 
 🔥 Editors: 
-VS Code                  10 hrs 54 mins      ██████████████████░░░░░░░   72.49 % 
-Obsidian                 4 hrs 8 mins        ███████░░░░░░░░░░░░░░░░░░   27.51 % 
+VS Code                  10 hrs 16 mins      ████████████████████████░   96.98 % 
+Obsidian                 19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.02 % 
 
 💻 Operating System: 
-Linux                    15 hrs 2 mins       █████████████████████████   100.00 % 
+Linux                    10 hrs 35 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
